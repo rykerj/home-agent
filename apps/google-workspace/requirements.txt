@@ -1,0 +1,13 @@
+# Google Workspace API client (Pinned from Hermes runtime venv)
+# Installed into the Hermes install venv via `uv pip install` with --install-deps,
+# NOT with a bare `pip install`. Resolve the real venv python path in this repo via:
+#   python -c 'import pm; print(pm.paths.venv_python() or "<REPO>/installs/*/environments/*/venv/bin/python")'
+google-auth-oauthlib==1.5.0
+oauthlib==4.0.1
+google-api-python-client==2.201.0
+google-auth==2.62.0
+pyasn1==0.6.5
+
+# NOTE: The `gws` CLI itself is an EXTERNAL runtime dependency (see SKILL.md).
+# This package set drives the bundled Python fallback in google_api.py and powers
+# setup.py's OAuth exchange; it does not need gws installed to authenticate.
