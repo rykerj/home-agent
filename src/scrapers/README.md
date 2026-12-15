@@ -1,6 +1,6 @@
-# Smith's Diaper Bridge
+# Smith's Product Scraper Bridge
 
-This script provides a bridge to extract structured product data from Smith's Food and Drug via a running Chrome instance.
+This script provides a robust bridge to automate data extraction from Smith's Food and Drug via a running Chrome instance (Remote Debugging).
 
 ## Prerequisites
 
@@ -10,6 +10,13 @@ This script provides a bridge to extract structured product data from Smith's Fo
 
 ## Usage
 
-1.  Open Chrome with the debugging flag.
-2.  Run the bridge: `python smiths_bridge.py`
-3.  The data will be saved to `smiths_data_bridge.json`.
+You can now search for any product by passing the `--query` argument.
+
+**Basic Example:**
+`python smiths_bridge.py --query "diapers"`
+
+**Specific Output File:**
+`python smiths_bridge.py --query "pampers" --output "pampers_data.json"`
+
+**Help:**
+`python smiths_bridge.py --help`
